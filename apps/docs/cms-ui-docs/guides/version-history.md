@@ -6,7 +6,7 @@ sidebar_label: Version History
 
 # Version History and Rollback Guide
 
-CMS UI includes automated versioning and rollback capabilities. Every time an entry or page layout is saved or published, a point-in-time snapshot is recorded in PostgreSQL, ensuring that content teams can audit changes, compare revisions, and recover from accidental deletions or regressions.
+Arka CMS includes automated versioning and rollback capabilities. Every time an entry or page layout is saved or published, a point-in-time snapshot is recorded in PostgreSQL, ensuring that content teams can audit changes, compare revisions, and recover from accidental deletions or regressions.
 
 ---
 

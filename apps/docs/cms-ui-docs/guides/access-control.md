@@ -6,13 +6,13 @@ sidebar_label: Access Control & RBAC
 
 # Access Control and RBAC Guide
 
-CMS UI implements enterprise-grade identity management, Role-Based Access Control (RBAC), and Multi-Factor Authentication (MFA) to protect content and administrative operations.
+Arka CMS implements enterprise-grade identity management, Role-Based Access Control (RBAC), and Multi-Factor Authentication (MFA) to protect content and administrative operations.
 
 ---
 
 ## Authentication and Sessions
 
-CMS UI uses secure, cookie-based session management managed by the backend API:
+Arka CMS uses secure, cookie-based session management managed by the backend API:
 
 - **HTTP-Only Cookies**: Authentication tokens are stored in secure, SameSite HTTP-only cookies, preventing token theft via client-side JavaScript (XSS attacks).
 - **Session Hydration**: On application load, the `AuthHydrator` component executes a session verification request (`GET /api/v1/auth/me`).
@@ -32,7 +32,7 @@ The platform uses a capability-based authorization model:
 
 ### Route Guard Architecture
 
-CMS UI enforces access control at the router level via React guard components:
+Arka CMS enforces access control at the router level via React guard components:
 
 - **`AuthGuard`**: Redirects unauthenticated users to the `/login` screen while preserving the intended destination URL.
 - **`RoleGuard`**: Validates whether the active user possesses the required capability for the route (such as schema management). Unauthorized users are redirected to an Access Denied view.

@@ -6,7 +6,7 @@ sidebar_label: Media Library
 
 # Media Library Guide
 
-CMS UI provides a centralized digital asset management interface designed for organizing, searching, and inserting media files across both structured schemas and visual page builder layouts.
+Arka CMS provides a centralized digital asset management interface designed for organizing, searching, and inserting media files across both structured schemas and visual page builder layouts.
 
 ---
 

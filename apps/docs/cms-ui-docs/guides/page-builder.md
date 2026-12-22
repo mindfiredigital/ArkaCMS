@@ -6,13 +6,13 @@ sidebar_label: Page Builder
 
 # Visual Page Builder Guide
 
-CMS UI includes a visual drag-and-drop page editor built on top of **GrapesJS v0.23**. It runs inside an isolated iframe to provide sandbox protection, preventing admin stylesheet leaks while enabling real-time previewing, style inspection, and dynamic schema binding.
+Arka CMS includes a visual drag-and-drop page editor built on top of **GrapesJS v0.23**. It runs inside an isolated iframe to provide sandbox protection, preventing admin stylesheet leaks while enabling real-time previewing, style inspection, and dynamic schema binding.
 
 ---
 
 ## Accessing the Page Builder
 
-1. In the CMS UI sidebar, navigate to **Collections**.
+1. In the Arka CMS sidebar, navigate to **Collections**.
 2. Select any collection containing a `page` or layout field type.
 3. Click on an entry to open the editor.
 4. Select the **Visual Canvas** tab to launch the GrapesJS editor.
@@ -69,7 +69,7 @@ Pre-built components with production styling:
 
 ## Media Asset Integration
 
-The page builder integrates directly with the CMS UI Media Library:
+The page builder integrates directly with the Arka CMS Media Library:
 
 1. Select an image component on the canvas.
 2. Click the image source input in the traits inspector.

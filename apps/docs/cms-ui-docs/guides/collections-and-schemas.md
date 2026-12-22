@@ -6,13 +6,13 @@ sidebar_label: Collections & Schemas
 
 # Collections and Schemas Guide
 
-CMS UI is built directly on top of the Agentic Headless CMS schema engine. It allows content teams and developers to configure flexible content models, create multi-entry collections, manage structured fields, and seamlessly link headless data to visual layouts.
+Arka CMS is built directly on top of the Agentic Headless CMS schema engine. It allows content teams and developers to configure flexible content models, create multi-entry collections, manage structured fields, and seamlessly link headless data to visual layouts.
 
 ---
 
 ## Schema Architecture
 
-In Agentic Headless CMS, all content models are defined as normalized schemas. CMS UI communicates with the backend schema endpoints (`/api/v1/schemas`) using typed contracts validated at runtime with Zod:
+In Agentic Headless CMS, all content models are defined as normalized schemas. Arka CMS communicates with the backend schema endpoints (`/api/v1/schemas`) using typed contracts validated at runtime with Zod:
 
 - **Schema Metadata**: Each schema contains a human-readable name, a unique URL slug, an optional description, and a layout mode (structured collection or visual page).
 - **Field Definitions**: Schemas contain an array of typed field definitions specifying validation rules, default values, and presentation hints.
@@ -22,7 +22,7 @@ In Agentic Headless CMS, all content models are defined as normalized schemas. C
 
 ## Supported Field Types
 
-CMS UI supports a comprehensive set of schema field types:
+Arka CMS supports a comprehensive set of schema field types:
 
 | Field Type      | UI Component          | Description                                                                  |
 | --------------- | --------------------- | ---------------------------------------------------------------------------- |
@@ -57,7 +57,7 @@ Collections represent repeated datasets where each entry shares the same schema 
 
 ## Structured Data vs Visual Pages
 
-CMS UI supports two entry authoring workflows:
+Arka CMS supports two entry authoring workflows:
 
 ### 1. Structured Entries
 

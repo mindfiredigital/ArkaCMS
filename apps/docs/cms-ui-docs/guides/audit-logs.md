@@ -6,13 +6,13 @@ sidebar_label: Audit Logs
 
 # Audit Logs and Governance Guide
 
-Agentic Headless CMS provides a tamper-evident audit logging system accessible directly within CMS UI. Every administrative action, authentication attempt, content mutation, and schema alteration is recorded as an immutable audit record for compliance and accountability.
+Agentic Headless CMS provides a tamper-evident audit logging system accessible directly within Arka CMS. Every administrative action, authentication attempt, content mutation, and schema alteration is recorded as an immutable audit record for compliance and accountability.
 
 ---
 
 ## Accessing Audit Logs
 
-1. In the CMS UI sidebar, navigate to **Audit Logs**.
+1. In the Arka CMS sidebar, navigate to **Audit Logs**.
 2. Privileged users (such as administrators and security auditors) can browse the event stream.
 3. The dashboard displays the most recent activities with pagination and real-time refresh.
 
@@ -58,4 +58,4 @@ The Audit Log viewer provides multi-criteria filtering:
 
 - [Access Control and RBAC](/cms-ui/docs/guides/access-control)
 - [Version History and Rollback](/cms-ui/docs/guides/version-history)
-- [Introduction to CMS UI](/cms-ui/docs/getting-started/introduction)
+- [Introduction to Arka CMS](/cms-ui/docs/getting-started/introduction)
