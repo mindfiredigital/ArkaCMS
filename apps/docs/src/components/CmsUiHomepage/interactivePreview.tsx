@@ -44,22 +44,22 @@ export function InteractivePreview() {
     },
     {
       key: 'tokens',
-      label: 'Dynamic Tokens & Schemas',
-      tagline: 'Click-to-bind {{title}}, {{author}}, and repeated slots',
+      label: 'Schema Builder & Tokens',
+      tagline: 'Click-to-bind {{title}}, {{author}}, and repeatable page slots',
       icon: <LayersIcon size={16} />,
-      url: 'studio.local:3003/posts/schemas/tokens',
+      url: 'studio.local:3003/sites/main-site/developer/schemas',
       screenshot: useBaseUrl('/img/cms-ui/dynamic-tokens.png'),
       detailTitle: 'Schema Token Ingestion',
       detailDesc:
-        'Inject dynamic tokens into repeating components that automatically hydrate live data from your headless backend.',
-      docsUrl: '/cms-ui/docs/guides/collections-and-schemas',
+        'Define structured schemas per website and inject dynamic tokens into repeating components that hydrate live site data.',
+      docsUrl: '/cms-ui/docs/guides/schema-builder',
     },
     {
       key: 'rollback',
       label: 'Version History & Rollback',
       tagline: 'Automated database snapshots with 1-click restore',
       icon: <ClockIcon size={16} />,
-      url: 'studio.local:3003/collections/version-history',
+      url: 'studio.local:3003/sites/main-site/pages/version-history',
       screenshot: useBaseUrl('/img/cms-ui/version-history.png'),
       detailTitle: 'Point-in-Time Revision Control',
       detailDesc:
