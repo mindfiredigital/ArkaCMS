@@ -266,7 +266,7 @@ export const Sidebar = () => {
           <span className="text-zinc-950 font-bold text-lg">A</span>
         </div>
         <span className="font-semibold text-zinc-100 text-lg tracking-tight">
-          Agentic
+          Arka Cms
         </span>
       </div>
       <button
@@ -291,7 +291,7 @@ export const Sidebar = () => {
           <span className="text-zinc-950 font-bold text-lg">A</span>
         </div>
         <span className="font-semibold text-zinc-100 text-lg tracking-tight">
-          Agentic
+          Arka Cms
         </span>
       </div>
       <button

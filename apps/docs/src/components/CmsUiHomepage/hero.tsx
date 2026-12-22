@@ -13,7 +13,7 @@ export function CmsUiHeroSection({
   const heroImage = screenshotUrl || defaultScreenshot;
 
   return (
-    <section className={styles.hero} aria-label="CMS UI Hero">
+    <section className={styles.hero} aria-label="Arka CMS Hero">
       <div className={styles.glowTop} aria-hidden="true" />
       <div className={styles.gridOverlay} aria-hidden="true" />
 
@@ -68,7 +68,7 @@ export function CmsUiHeroSection({
 
             <img
               src={heroImage}
-              alt="Agentic CMS UI Visual Canvas Editor"
+              alt="Arka CMS Visual Canvas Editor"
               className={styles.windowScreenshot}
             />
           </div>

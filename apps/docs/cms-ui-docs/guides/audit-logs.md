@@ -6,13 +6,13 @@ sidebar_label: Audit Logs
 
 # Audit Logs and Governance Guide
 
-Agentic Headless CMS provides a tamper-evident audit logging system accessible directly within CMS UI. Every administrative action, authentication attempt, content mutation, and schema alteration is recorded as an immutable audit record for compliance and accountability.
+Agentic Headless CMS provides a tamper-evident audit logging system accessible directly within Arka CMS. Every administrative action, authentication attempt, content mutation, and schema alteration is recorded as an immutable audit record for compliance and accountability.
 
 ---
 
 ## Accessing Audit Logs
 
-1. In the CMS UI sidebar, navigate to **Audit Logs**.
+1. In the Arka CMS sidebar, navigate to **Audit Logs**.
 2. Privileged users (such as administrators and security auditors) can browse the event stream.
 3. The dashboard displays the most recent activities with pagination and real-time refresh.
 
@@ -25,7 +25,7 @@ The audit engine tracks all critical lifecycle operations across the platform:
 | Category             | Action Types                                                                | Description                                                          |
 | -------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | **Authentication**   | `auth.login`, `auth.logout`, `auth.mfa_challenge`, `auth.password_reset`    | User sign-ins, failed attempts, and MFA verifications                |
-| **Content Mutation** | `entry.create`, `entry.update`, `entry.delete`, `entry.publish`             | Changes made to collection entries and marketing pages               |
+| **Content Mutation** | `entry.create`, `entry.update`, `entry.delete`, `entry.publish`             | Changes made to website pages, posts, and site entries               |
 | **Version Rollback** | `version.restore`, `version.snapshot_created`                               | Historical revisions created or restored                             |
 | **Schema Changes**   | `schema.create`, `schema.update`, `schema.field_add`, `schema.field_remove` | Alterations to content models, data types, and field options         |
 | **Access Control**   | `user.invite`, `user.role_change`, `mfa.reset_requested`                    | Role assignments, user permission updates, and administrative resets |
@@ -58,4 +58,4 @@ The Audit Log viewer provides multi-criteria filtering:
 
 - [Access Control and RBAC](/cms-ui/docs/guides/access-control)
 - [Version History and Rollback](/cms-ui/docs/guides/version-history)
-- [Introduction to CMS UI](/cms-ui/docs/getting-started/introduction)
+- [Introduction to Arka CMS](/cms-ui/docs/getting-started/introduction)

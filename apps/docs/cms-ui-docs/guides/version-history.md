@@ -6,7 +6,7 @@ sidebar_label: Version History
 
 # Version History and Rollback Guide
 
-CMS UI includes automated versioning and rollback capabilities. Every time an entry or page layout is saved or published, a point-in-time snapshot is recorded in PostgreSQL, ensuring that content teams can audit changes, compare revisions, and recover from accidental deletions or regressions.
+Arka CMS includes automated versioning and rollback capabilities. Every time an entry or page layout is saved or published, a point-in-time snapshot is recorded in PostgreSQL, ensuring that content teams can audit changes, compare revisions, and recover from accidental deletions or regressions.
 
 ---
 
@@ -30,7 +30,7 @@ Each snapshot stores:
 
 ## Viewing Past Revisions
 
-1. Open any page or collection entry in the editor.
+1. Open any page entry in the **Page builder** (`/sites/:siteId/pages/:pageId`).
 2. In the top bar or side drawer, click the **Version History** icon.
 3. The version timeline opens, displaying a chronological list of all recorded snapshots.
 4. Clicking any previous revision loads a read-only preview of that historical state without affecting the live published content.

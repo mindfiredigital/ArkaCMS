@@ -1,40 +1,40 @@
 ---
 id: introduction
-title: Introduction to CMS UI
+title: Introduction to Arka CMS
 sidebar_label: Introduction
 ---
 
-# Introduction to CMS UI
+# Introduction to Arka CMS
 
-CMS UI is the visual studio and content administration interface built directly on top of the Agentic Headless CMS. It transforms a decoupled, API-first headless backend into a complete content management experience for editors, marketers, and developers.
+Arka CMS is the visual studio and content administration interface built directly on top of the Agentic Headless CMS. It transforms a decoupled, API-first headless backend into a complete content management experience for editors, marketers, and developers.
 
-While traditional headless CMS solutions force content teams to work with raw form fields or rely on developers for layout adjustments, CMS UI combines the flexibility of headless content schemas with visual drag-and-drop page composition.
+While traditional headless CMS solutions force content teams to work with raw form fields or rely on developers for layout adjustments, Arka CMS combines the flexibility of headless content schemas with visual drag-and-drop page composition.
 
 ---
 
 ## Built on Top of Headless CMS
 
-CMS UI is not an isolated tool; it natively integrates with the Agentic Headless CMS core architecture:
+Arka CMS is not an isolated tool; it natively integrates with the Agentic Headless CMS core architecture:
 
-### Schema System Integration
+### Websites, Pages & Schema Integration
 
-CMS UI directly consumes and extends the schema engine defined in CMS Core (`/api/v1/schemas`). Any content model configured in the headless backend—whether created via database migrations, the API, or the UI—is immediately available in CMS UI:
+Arka CMS organizes content around **Websites** (`/sites`), where each website workspace provides dedicated screens for **Pages** (`/sites/:siteId/pages`), **Posts** (`/sites/:siteId/posts`), **Inbox** (`/sites/:siteId/inbox`), **Media library** (`/sites/:siteId/media`), **Navigation Menus**, **Shared content**, **Theme & Styling**, **Site Settings**, **Schema Builder**, and **Layout blocks**:
 
-- **Field Definitions**: Supports text, rich text (Tiptap), numbers, booleans, dropdown selections, date/time pickers, media attachments, and relational foreign keys.
+- **Field Definitions**: Supports single-line and multi-line text, rich text (Tiptap), numbers, booleans, dropdown selections, URLs, and media attachments.
 - **Validation Rules**: Runtime schema validation is enforced via Zod contracts on both the client and server.
-- **Multi-Entry Collections**: Manage structured datasets (blog posts, products, team members, documentation articles) with individual entry drafts and publication states.
+- **Per-Website Content & Schemas**: Manage website pages, posts, and reusable structured schemas per site with independent draft and published states.
 
 ### Dual-Builder Architecture
 
-To maintain architectural separation of concerns, CMS UI implements a dual-builder pattern:
+To maintain architectural separation of concerns, Arka CMS implements a dual-builder pattern:
 
 1. **Structured Schema Layer (PageSideDrawer)**
-   - Content fields are entered through structured input drawers and stored as normalized JSON in PostgreSQL.
+   - Content fields defined in **Schema Builder** (`/sites/:siteId/developer/schemas`) are entered through structured input drawers and stored as normalized JSON in PostgreSQL.
    - This structured data remains decoupled from presentation, ready for consumption by external frontends (Next.js), mobile applications, and AI agents via REST and MCP servers.
 
-2. **Visual Presentation Layer (GrapesJS Canvas)**
-   - For landing pages and marketing layouts, editors can design layouts visually using GrapesJS in an isolated iframe.
-   - The visual builder reads the structured schema definitions and provides dynamic tokens (such as `{{title}}`, `{{author}}`, and `{{excerpt}}`) that automatically hydrate with live collection data.
+2. **Visual Presentation Layer (Page builder / GrapesJS Canvas)**
+   - For website pages and landing layouts, editors design pages visually in **Page builder** (`/sites/:siteId/pages/:pageId`) using GrapesJS inside an isolated iframe.
+   - The visual builder reads each page's structured schema definitions and provides dynamic tokens (such as `{{title}}`, `{{author}}`, and `{{excerpt}}`) that automatically hydrate with live site entry data.
 
 ---
 
@@ -72,7 +72,11 @@ To maintain architectural separation of concerns, CMS UI implements a dual-build
 
 - [Installation and Setup](/cms-ui/docs/getting-started/installation)
 - [Visual Page Builder Guide](/cms-ui/docs/guides/page-builder)
-- [Collections and Schemas Guide](/cms-ui/docs/guides/collections-and-schemas)
+- [Navigation Menus Guide](/cms-ui/docs/guides/navigation-menus)
+- [Shared Content Guide](/cms-ui/docs/guides/shared-content)
+- [Theme and Styling Guide](/cms-ui/docs/guides/theme-and-styling)
+- [Site Settings Guide](/cms-ui/docs/guides/site-settings)
+- [Schema Builder Guide](/cms-ui/docs/guides/schema-builder)
 - [Media Library Guide](/cms-ui/docs/guides/media-library)
 - [Version History and Rollback](/cms-ui/docs/guides/version-history)
 - [Audit Logs and Governance](/cms-ui/docs/guides/audit-logs)

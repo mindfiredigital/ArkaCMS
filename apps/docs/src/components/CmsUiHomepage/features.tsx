@@ -50,8 +50,8 @@ const FEATURES: FeatureCardData[] = [
   {
     id: 'page-schemas',
     icon: <PenToolIcon size={22} />,
-    title: 'Multi-Entry Page Schemas',
-    desc: 'Configure flexible schema sections and multi-entry items defined per page or shared across collection templates with draft status.',
+    title: 'Per-Site Page Schemas',
+    desc: 'Configure flexible single-entry and repeatable schema sections per website using Schema Builder with draft and published states.',
   },
 ];
 
@@ -60,7 +60,7 @@ export function CmsUiFeaturesSection() {
     <section
       id="features"
       className={styles.section}
-      aria-label="CMS UI Core Capabilities"
+      aria-label="Arka CMS Core Capabilities"
     >
       <div className={styles.inner}>
         {/* Section Header */}

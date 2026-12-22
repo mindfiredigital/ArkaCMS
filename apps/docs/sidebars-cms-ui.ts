@@ -14,7 +14,11 @@ const sidebarsCmsUi: SidebarsConfig = {
       collapsed: false,
       items: [
         'guides/page-builder',
-        'guides/collections-and-schemas',
+        'guides/navigation-menus',
+        'guides/shared-content',
+        'guides/theme-and-styling',
+        'guides/site-settings',
+        'guides/schema-builder',
         'guides/media-library',
         'guides/version-history',
         'guides/audit-logs',

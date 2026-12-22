@@ -5,7 +5,7 @@ import styles from './cta.module.css';
 
 export function CmsUiCTASection() {
   return (
-    <section className={styles.section} aria-label="CMS UI CTA">
+    <section className={styles.section} aria-label="Arka CMS CTA">
       {/* Border glow */}
       <div className={styles.glowBorder} aria-hidden="true" />
 
@@ -17,7 +17,8 @@ export function CmsUiCTASection() {
           <div className={styles.badge}>Documentation</div>
 
           <h2 className={styles.heading}>
-            Start with <span className={styles.gradientText}>CMS UI</span> Today
+            Start with <span className={styles.gradientText}>Arka CMS</span>{' '}
+            Today
           </h2>
 
           <p className={styles.subtext}>

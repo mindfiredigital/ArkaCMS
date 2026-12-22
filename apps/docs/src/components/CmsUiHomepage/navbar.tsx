@@ -16,17 +16,17 @@ export function CmsUiNavbar() {
   }, []);
 
   return (
-    <nav className={styles.navbar} aria-label="CMS UI Navigation">
+    <nav className={styles.navbar} aria-label="Arka CMS Navigation">
       <div className={styles.inner}>
         {/* Brand */}
         <Link to="/cms-ui" className={styles.brand}>
           <img
             src={logoUrl}
-            alt="Agentic CMS Flame Logo"
+            alt="Arka CMS Flame Logo"
             className={styles.logoImg}
           />
-          <span className={styles.brandTitle}>Agentic CMS</span>
-          <span className={styles.brandBadge}>UI Studio</span>
+          <span className={styles.brandTitle}>Arka CMS</span>
+          <span className={styles.brandBadge}>Studio</span>
         </Link>
 
         {/* Center Links */}

@@ -6,13 +6,13 @@ sidebar_label: Media Library
 
 # Media Library Guide
 
-CMS UI provides a centralized digital asset management interface designed for organizing, searching, and inserting media files across both structured schemas and visual page builder layouts.
+Arka CMS provides a centralized digital asset management interface designed for organizing, searching, and inserting media files across both structured schemas and visual page builder layouts.
 
 ---
 
 ## Overview
 
-The Media Library (`/media`) interacts directly with the backend storage adapter (supporting local filesystem storage or S3-compatible cloud buckets). All uploaded assets are indexed in PostgreSQL with full metadata, including dimensions, file size, MIME type, and attribution.
+The **Media library** (`/media` globally or `/sites/:siteId/media` inside a website workspace) interacts directly with the backend storage adapter (supporting local filesystem storage or S3-compatible cloud buckets). All uploaded assets are indexed in PostgreSQL with full metadata, including dimensions, file size, MIME type, and attribution.
 
 ---
 
@@ -59,9 +59,9 @@ The Media Library is embedded directly into the GrapesJS visual editor:
 
 ## Integration with Schema Fields
 
-For structured collections that define a `media` field type (such as an article cover image or author headshot):
+For page schemas that define a `media` field type (such as a cover image, hero visual, or author headshot):
 
-1. Open the collection entry in the **PageSideDrawer**.
+1. Open the page or post entry in the **PageSideDrawer**.
 2. Click the **Select Media** button on the media field input.
 3. Choose the asset from the picker modal and confirm.
 4. The media record ID and URL are saved as part of the entry's JSON payload.
@@ -71,5 +71,5 @@ For structured collections that define a `media` field type (such as an article 
 ## Next Steps
 
 - [Visual Page Builder Guide](/cms-ui/docs/guides/page-builder)
-- [Collections and Schemas Guide](/cms-ui/docs/guides/collections-and-schemas)
+- [Schema Builder Guide](/cms-ui/docs/guides/schema-builder)
 - [Audit Logs and Governance](/cms-ui/docs/guides/audit-logs)

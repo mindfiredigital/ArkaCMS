@@ -6,20 +6,20 @@ type PkgType = 'pnpm' | 'npm' | 'docker' | 'git';
 
 const COMMANDS: Record<PkgType, { cmd: string; desc: string }> = {
   pnpm: {
-    cmd: 'pnpm --filter @agentic/cms-ui dev',
+    cmd: 'pnpm --filter arka-cms dev',
     desc: 'Runs the Vite development server with hot-reload at http://localhost:3003',
   },
   npm: {
     cmd: 'cd apps/cms-ui && npm run dev',
-    desc: 'Starts the CMS UI standalone development server',
+    desc: 'Starts the Arka CMS standalone development server',
   },
   docker: {
     cmd: 'docker compose up cms-ui -d',
-    desc: 'Launches containerized CMS UI linked to your backend and Redis',
+    desc: 'Launches containerized Arka CMS linked to your backend and Redis',
   },
   git: {
     cmd: 'git clone https://github.com/mindfiredigital/agentic-headless-cms.git',
-    desc: 'Clones the complete monorepo including Core, Backend, and CMS UI',
+    desc: 'Clones the complete monorepo including Core, Backend, and Arka CMS',
   },
 };
 
@@ -36,7 +36,7 @@ export function CmsUiQuickstartSection() {
   };
 
   return (
-    <section className={styles.section} aria-label="CMS UI Quickstart">
+    <section className={styles.section} aria-label="Arka CMS Quickstart">
       <div className={styles.inner}>
         {/* Section Header */}
         <div className={styles.header}>
@@ -48,7 +48,7 @@ export function CmsUiQuickstartSection() {
             Launch in <span className={styles.gradientWord}>Seconds</span>
           </h2>
           <p className={styles.subtitle}>
-            Clone and run the CMS UI studio directly on your machine.
+            Clone and run the Arka CMS studio directly on your machine.
             Pre-configured to instantly bind to your local backend.
           </p>
         </div>
