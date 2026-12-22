@@ -175,5 +175,6 @@ If your operating system or local DNS resolver does not resolve subdomains autom
 
 - [Introduction to Arka CMS](/cms-ui/docs/getting-started/introduction)
 - [Visual Page Builder Guide](/cms-ui/docs/guides/page-builder)
-- [Collections and Schemas Guide](/cms-ui/docs/guides/collections-and-schemas)
+- [Schema Builder Guide](/cms-ui/docs/guides/schema-builder)
+- [Site Settings Guide](/cms-ui/docs/guides/site-settings)
 - [Media Library Guide](/cms-ui/docs/guides/media-library)

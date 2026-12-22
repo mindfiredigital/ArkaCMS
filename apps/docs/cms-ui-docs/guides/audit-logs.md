@@ -25,7 +25,7 @@ The audit engine tracks all critical lifecycle operations across the platform:
 | Category             | Action Types                                                                | Description                                                          |
 | -------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | **Authentication**   | `auth.login`, `auth.logout`, `auth.mfa_challenge`, `auth.password_reset`    | User sign-ins, failed attempts, and MFA verifications                |
-| **Content Mutation** | `entry.create`, `entry.update`, `entry.delete`, `entry.publish`             | Changes made to collection entries and marketing pages               |
+| **Content Mutation** | `entry.create`, `entry.update`, `entry.delete`, `entry.publish`             | Changes made to website pages, posts, and site entries               |
 | **Version Rollback** | `version.restore`, `version.snapshot_created`                               | Historical revisions created or restored                             |
 | **Schema Changes**   | `schema.create`, `schema.update`, `schema.field_add`, `schema.field_remove` | Alterations to content models, data types, and field options         |
 | **Access Control**   | `user.invite`, `user.role_change`, `mfa.reset_requested`                    | Role assignments, user permission updates, and administrative resets |

@@ -30,7 +30,7 @@ Each snapshot stores:
 
 ## Viewing Past Revisions
 
-1. Open any page or collection entry in the editor.
+1. Open any page entry in the **Page builder** (`/sites/:siteId/pages/:pageId`).
 2. In the top bar or side drawer, click the **Version History** icon.
 3. The version timeline opens, displaying a chronological list of all recorded snapshots.
 4. Clicking any previous revision loads a read-only preview of that historical state without affecting the live published content.

@@ -12,10 +12,9 @@ Arka CMS includes a visual drag-and-drop page editor built on top of **GrapesJS 
 
 ## Accessing the Page Builder
 
-1. In the Arka CMS sidebar, navigate to **Collections**.
-2. Select any collection containing a `page` or layout field type.
-3. Click on an entry to open the editor.
-4. Select the **Visual Canvas** tab to launch the GrapesJS editor.
+1. From **Websites** (`/sites`), select a website to open its workspace.
+2. In the **Content Studio** section of the sidebar, click **Pages** (`/sites/:siteId/pages`).
+3. Select a page (or create a new page) to open the **Page builder** (`/sites/:siteId/pages/:pageId`).
 
 ---
 

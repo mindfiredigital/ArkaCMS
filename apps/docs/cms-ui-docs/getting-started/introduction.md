@@ -16,25 +16,25 @@ While traditional headless CMS solutions force content teams to work with raw fo
 
 Arka CMS is not an isolated tool; it natively integrates with the Agentic Headless CMS core architecture:
 
-### Schema System Integration
+### Websites, Pages & Schema Integration
 
-Arka CMS directly consumes and extends the schema engine defined in CMS Core (`/api/v1/schemas`). Any content model configured in the headless backend—whether created via database migrations, the API, or the studio—is immediately available in Arka CMS:
+Arka CMS organizes content around **Websites** (`/sites`), where each website workspace provides dedicated screens for **Pages** (`/sites/:siteId/pages`), **Posts** (`/sites/:siteId/posts`), **Inbox** (`/sites/:siteId/inbox`), **Media library** (`/sites/:siteId/media`), **Navigation Menus**, **Shared content**, **Theme & Styling**, **Site Settings**, **Schema Builder**, and **Layout blocks**:
 
-- **Field Definitions**: Supports text, rich text (Tiptap), numbers, booleans, dropdown selections, date/time pickers, media attachments, and relational foreign keys.
+- **Field Definitions**: Supports single-line and multi-line text, rich text (Tiptap), numbers, booleans, dropdown selections, URLs, and media attachments.
 - **Validation Rules**: Runtime schema validation is enforced via Zod contracts on both the client and server.
-- **Multi-Entry Collections**: Manage structured datasets (blog posts, products, team members, documentation articles) with individual entry drafts and publication states.
+- **Per-Website Content & Schemas**: Manage website pages, posts, and reusable structured schemas per site with independent draft and published states.
 
 ### Dual-Builder Architecture
 
 To maintain architectural separation of concerns, Arka CMS implements a dual-builder pattern:
 
 1. **Structured Schema Layer (PageSideDrawer)**
-   - Content fields are entered through structured input drawers and stored as normalized JSON in PostgreSQL.
+   - Content fields defined in **Schema Builder** (`/sites/:siteId/developer/schemas`) are entered through structured input drawers and stored as normalized JSON in PostgreSQL.
    - This structured data remains decoupled from presentation, ready for consumption by external frontends (Next.js), mobile applications, and AI agents via REST and MCP servers.
 
-2. **Visual Presentation Layer (GrapesJS Canvas)**
-   - For landing pages and marketing layouts, editors can design layouts visually using GrapesJS in an isolated iframe.
-   - The visual builder reads the structured schema definitions and provides dynamic tokens (such as `{{title}}`, `{{author}}`, and `{{excerpt}}`) that automatically hydrate with live collection data.
+2. **Visual Presentation Layer (Page builder / GrapesJS Canvas)**
+   - For website pages and landing layouts, editors design pages visually in **Page builder** (`/sites/:siteId/pages/:pageId`) using GrapesJS inside an isolated iframe.
+   - The visual builder reads each page's structured schema definitions and provides dynamic tokens (such as `{{title}}`, `{{author}}`, and `{{excerpt}}`) that automatically hydrate with live site entry data.
 
 ---
 
@@ -71,9 +71,12 @@ To maintain architectural separation of concerns, Arka CMS implements a dual-bui
 ## Next Steps
 
 - [Installation and Setup](/cms-ui/docs/getting-started/installation)
-- [User Journeys](/cms-ui/docs/guides/user-journeys)
 - [Visual Page Builder Guide](/cms-ui/docs/guides/page-builder)
-- [Collections and Schemas Guide](/cms-ui/docs/guides/collections-and-schemas)
+- [Navigation Menus Guide](/cms-ui/docs/guides/navigation-menus)
+- [Shared Content Guide](/cms-ui/docs/guides/shared-content)
+- [Theme and Styling Guide](/cms-ui/docs/guides/theme-and-styling)
+- [Site Settings Guide](/cms-ui/docs/guides/site-settings)
+- [Schema Builder Guide](/cms-ui/docs/guides/schema-builder)
 - [Media Library Guide](/cms-ui/docs/guides/media-library)
 - [Version History and Rollback](/cms-ui/docs/guides/version-history)
 - [Audit Logs and Governance](/cms-ui/docs/guides/audit-logs)
