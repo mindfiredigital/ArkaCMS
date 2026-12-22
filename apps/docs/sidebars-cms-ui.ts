@@ -13,6 +13,7 @@ const sidebarsCmsUi: SidebarsConfig = {
       label: 'Guides',
       collapsed: false,
       items: [
+        'guides/user-journeys',
         'guides/page-builder',
         'guides/collections-and-schemas',
         'guides/media-library',
