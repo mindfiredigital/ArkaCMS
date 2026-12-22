@@ -1,24 +1,24 @@
 ---
 id: introduction
-title: Introduction to CMS UI
+title: Introduction to Arka CMS
 sidebar_label: Introduction
 ---
 
-# Introduction to CMS UI
+# Introduction to Arka CMS
 
-CMS UI is the visual studio and content administration interface built directly on top of the Agentic Headless CMS. It transforms a decoupled, API-first headless backend into a complete content management experience for editors, marketers, and developers.
+Arka CMS is the visual studio and content administration interface built directly on top of the Agentic Headless CMS. It transforms a decoupled, API-first headless backend into a complete content management experience for editors, marketers, and developers.
 
-While traditional headless CMS solutions force content teams to work with raw form fields or rely on developers for layout adjustments, CMS UI combines the flexibility of headless content schemas with visual drag-and-drop page composition.
+While traditional headless CMS solutions force content teams to work with raw form fields or rely on developers for layout adjustments, Arka CMS combines the flexibility of headless content schemas with visual drag-and-drop page composition.
 
 ---
 
 ## Built on Top of Headless CMS
 
-CMS UI is not an isolated tool; it natively integrates with the Agentic Headless CMS core architecture:
+Arka CMS is not an isolated tool; it natively integrates with the Agentic Headless CMS core architecture:
 
 ### Schema System Integration
 
-CMS UI directly consumes and extends the schema engine defined in CMS Core (`/api/v1/schemas`). Any content model configured in the headless backend—whether created via database migrations, the API, or the UI—is immediately available in CMS UI:
+Arka CMS directly consumes and extends the schema engine defined in CMS Core (`/api/v1/schemas`). Any content model configured in the headless backend—whether created via database migrations, the API, or the studio—is immediately available in Arka CMS:
 
 - **Field Definitions**: Supports text, rich text (Tiptap), numbers, booleans, dropdown selections, date/time pickers, media attachments, and relational foreign keys.
 - **Validation Rules**: Runtime schema validation is enforced via Zod contracts on both the client and server.
@@ -26,7 +26,7 @@ CMS UI directly consumes and extends the schema engine defined in CMS Core (`/ap
 
 ### Dual-Builder Architecture
 
-To maintain architectural separation of concerns, CMS UI implements a dual-builder pattern:
+To maintain architectural separation of concerns, Arka CMS implements a dual-builder pattern:
 
 1. **Structured Schema Layer (PageSideDrawer)**
    - Content fields are entered through structured input drawers and stored as normalized JSON in PostgreSQL.
@@ -71,6 +71,7 @@ To maintain architectural separation of concerns, CMS UI implements a dual-build
 ## Next Steps
 
 - [Installation and Setup](/cms-ui/docs/getting-started/installation)
+- [User Journeys](/cms-ui/docs/guides/user-journeys)
 - [Visual Page Builder Guide](/cms-ui/docs/guides/page-builder)
 - [Collections and Schemas Guide](/cms-ui/docs/guides/collections-and-schemas)
 - [Media Library Guide](/cms-ui/docs/guides/media-library)

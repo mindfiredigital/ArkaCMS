@@ -6,7 +6,7 @@ sidebar_label: Installation
 
 # Installation and Setup
 
-CMS UI can be installed and executed using two primary methods depending on your environment:
+Arka CMS can be installed and executed using two primary methods depending on your environment:
 
 - **Method 1: Local Monorepo Setup**: Best for development and customization of the Studio, schemas, and custom GrapesJS blocks.
 - **Method 2: Docker Compose Deployment**: Best for running the full platform with PostgreSQL, Redis, Backend API, Web Frontend, and the Nginx Gateway.
@@ -29,7 +29,7 @@ Verify that your local system satisfies the following minimum requirements:
 
 ## Method 1: Local Monorepo Setup
 
-This method runs CMS UI locally via Vite alongside the backend API and database.
+This method runs Arka CMS locally via Vite alongside the backend API and database.
 
 ### 1. Clone the Monorepo
 
@@ -67,7 +67,7 @@ Default seeded credentials:
 - **Email**: `admin@agentic-cms.com`
 - **Password**: `admin` (or `Password123!` depending on `.env` configuration)
 
-### 4. Configure CMS UI Environment
+### 4. Configure Arka CMS Environment
 
 Create the environment file inside `apps/cms-ui/`:
 
@@ -97,17 +97,17 @@ To start all services concurrently:
 pnpm dev
 ```
 
-Or run CMS UI independently:
+Or run Arka CMS independently:
 
 ```bash
-pnpm --filter cms-ui dev
+pnpm --filter arka-cms dev
 ```
 
 ### Local Port Allocation
 
 | Service                  | Local URL             | Port |
 | ------------------------ | --------------------- | ---- |
-| **CMS UI Studio**        | http://localhost:3003 | 3003 |
+| **Arka CMS Studio**      | http://localhost:3003 | 3003 |
 | **Backend API**          | http://localhost:3000 | 3000 |
 | **Web Frontend**         | http://localhost:3001 | 3001 |
 | **Documentation Portal** | http://localhost:3002 | 3002 |
@@ -140,14 +140,14 @@ This launches the following containers:
 
 When running via Docker Compose, all HTTP traffic flows through the Nginx gateway on port **80**:
 
-| Application          | Gateway URL            | Routing Behavior                             |
-| -------------------- | ---------------------- | -------------------------------------------- |
-| **CMS UI Studio**    | http://cms.localhost   | Direct proxy to `cms-ui` container           |
-| **CMS UI Alternate** | http://admin.localhost | Direct proxy to `cms-ui` container           |
-| **Admin Redirect**   | http://localhost/admin | HTTP 302 redirect to `http://cms.localhost/` |
-| **Web Frontend**     | http://localhost       | Direct proxy to `frontend` container         |
-| **Backend REST API** | http://localhost/api/  | Direct proxy to `backend` container          |
-| **API Subdomain**    | http://api.localhost   | Direct proxy to `backend` container          |
+| Application            | Gateway URL            | Routing Behavior                             |
+| ---------------------- | ---------------------- | -------------------------------------------- |
+| **Arka CMS Studio**    | http://cms.localhost   | Direct proxy to `cms-ui` container           |
+| **Arka CMS Alternate** | http://admin.localhost | Direct proxy to `cms-ui` container           |
+| **Admin Redirect**     | http://localhost/admin | HTTP 302 redirect to `http://cms.localhost/` |
+| **Web Frontend**       | http://localhost       | Direct proxy to `frontend` container         |
+| **Backend REST API**   | http://localhost/api/  | Direct proxy to `backend` container          |
+| **API Subdomain**      | http://api.localhost   | Direct proxy to `backend` container          |
 
 ### 3. Local Subdomain Resolution Note
 
@@ -173,7 +173,7 @@ If your operating system or local DNS resolver does not resolve subdomains autom
 
 ## Next Steps
 
-- [Introduction to CMS UI](/cms-ui/docs/getting-started/introduction)
+- [Introduction to Arka CMS](/cms-ui/docs/getting-started/introduction)
 - [Visual Page Builder Guide](/cms-ui/docs/guides/page-builder)
 - [Collections and Schemas Guide](/cms-ui/docs/guides/collections-and-schemas)
 - [Media Library Guide](/cms-ui/docs/guides/media-library)
