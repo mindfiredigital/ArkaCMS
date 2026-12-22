@@ -27,8 +27,8 @@ export default function CmsUiFooter() {
         }}
       >
         <p style={{ margin: 0, fontWeight: 500 }}>
-          © {new Date().getFullYear()} Mindfire Digital LLP · Agentic CMS UI ·
-          MIT License
+          © {new Date().getFullYear()} Mindfire Digital LLP · Arka CMS · MIT
+          License
         </p>
 
         <div style={{ display: 'flex', gap: '1.75rem', alignItems: 'center' }}>

@@ -60,7 +60,7 @@ export function CmsUiFeaturesSection() {
     <section
       id="features"
       className={styles.section}
-      aria-label="CMS UI Core Capabilities"
+      aria-label="Arka CMS Core Capabilities"
     >
       <div className={styles.inner}>
         {/* Section Header */}

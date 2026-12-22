@@ -72,7 +72,7 @@ const config: Config = {
         },
         {
           to: '/cms-ui',
-          label: 'CMS UI Studio',
+          label: 'Arka CMS',
           position: 'left',
         },
         {
@@ -85,7 +85,7 @@ const config: Config = {
               to: '/docs/getting-started/introduction',
             },
             {
-              label: 'CMS UI Studio Docs',
+              label: 'Arka CMS Docs',
               to: '/cms-ui/docs/getting-started/introduction',
             },
           ],

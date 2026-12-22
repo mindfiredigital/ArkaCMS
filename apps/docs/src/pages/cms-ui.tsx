@@ -12,10 +12,10 @@ export default function CmsUiHome(): React.JSX.Element {
     <Layout
       wrapperClassName="cms-ui-page"
       noFooter
-      title="CMS UI – Admin Studio | Agentic CMS"
-      description="A modern, open-source CMS admin studio with visual page builder, dynamic tokens, media library, and tamper-evident audit logs."
+      title="Arka CMS – Studio | Agentic CMS"
+      description="Arka CMS is a modern, open-source CMS studio with visual page builder, dynamic tokens, media library, and tamper-evident audit logs."
     >
-      {/* Custom CMS UI Top Navigation (Replaces Default Docusaurus Navbar) */}
+      {/* Custom Arka CMS Top Navigation (Replaces Default Docusaurus Navbar) */}
       <CmsUiNavbar />
 
       <div
